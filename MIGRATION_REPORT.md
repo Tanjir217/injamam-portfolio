@@ -10,6 +10,7 @@ The `react-migration` branch now contains the React + Vite + Tailwind migration 
 - Requested structure added under `public/` and `src/` with components, layout, pages, hooks, and utilities.
 - Original CSS, fonts, asset paths, section IDs, class names, content, links, and interaction contracts preserved.
 - Home, About, Services, Works, Testimonials, Contact, and Footer converted to JSX.
+- Header and mobile navigation converted to JSX; `src/legacy-markup.html` remains only as an audit reference and is no longer used at runtime.
 - Original dropdown, CV popup, anchor scroll, scrollspy, floating menu, mobile navigation, and contact-form success flow retained.
 - Ponytail and Graphify were installed/verified as tooling; Graphify output remains ignored.
 
