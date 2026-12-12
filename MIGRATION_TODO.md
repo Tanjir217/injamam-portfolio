@@ -10,7 +10,7 @@ Complete one step at a time. After each step: test it, commit it, push it to `re
 - [ ] 2. Capture the original visual/functional baseline at desktop, tablet, and mobile sizes.
 - [x] 3. Scaffold React + Vite without changing the original design or removing legacy files.
 - [x] 4. Port the page shell, assets, fonts, and original CSS with visual parity.
-- [ ] 5. Port header, dropdown, CV action, anchors, scrollspy, floating menu, and mobile navigation.
+- [x] 5. Port header, dropdown, CV action, anchors, scrollspy, floating menu, and mobile navigation.
 - [ ] 6. Port home and about sections.
 - [ ] 7. Port services and works sections, including animations and external links.
 - [ ] 8. Port testimonials, contact section, form contract, and footer.
