@@ -12,7 +12,7 @@ Complete one step at a time. After each step: test it, commit it, push it to `re
 - [x] 4. Port the page shell, assets, fonts, and original CSS with visual parity.
 - [x] 5. Port header, dropdown, CV action, anchors, scrollspy, floating menu, and mobile navigation.
 - [x] 6. Port home and about sections.
-- [ ] 7. Port services and works sections, including animations and external links.
+- [x] 7. Port services and works sections, including animations and external links.
 - [ ] 8. Port testimonials, contact section, form contract, and footer.
 - [ ] 9. Add responsive and interaction regression tests.
 - [ ] 10. Compare screenshots at all required viewports and fix only parity regressions.
@@ -21,7 +21,7 @@ Complete one step at a time. After each step: test it, commit it, push it to `re
 
 ## Architecture checkpoint
 
-The migration now follows the requested React layout with `public/`, `src/components/`, `src/layouts/`, `src/pages/`, `src/hooks/`, and `src/utils/`. Home and About are now real JSX components with the original class names, content, assets, and inline styling preserved. The remaining sections still use the temporary legacy-markup adapter while they are converted incrementally.
+The migration now follows the requested React layout with `public/`, `src/components/`, `src/layouts/`, `src/pages/`, `src/hooks/`, and `src/utils/`. Home, About, Services, and Works are now real JSX components with the original class names, content, assets, animations, and links preserved. The remaining sections still use the temporary legacy-markup adapter while they are converted incrementally.
 
 ## Current baseline facts
 
