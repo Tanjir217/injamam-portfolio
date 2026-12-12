@@ -1,4 +1,3 @@
-import LegacyMarkup from '../components/LegacyMarkup';
 import Header from '../components/Header';
 import Home from '../pages/Home';
 
