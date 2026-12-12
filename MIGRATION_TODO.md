@@ -16,7 +16,7 @@ Complete one step at a time. After each step: test it, commit it, push it to `re
 - [x] 8. Port testimonials, contact section, form contract, and footer.
 - [x] 9. Add responsive and interaction regression tests.
 - [x] 10. Compare screenshots at all required viewports and fix only parity regressions.
-- [ ] 11. Run production build, console/network checks, and measured performance checks.
+- [x] 11. Run production build, console/network checks, and measured performance checks.
 - [ ] 12. Complete migration report and final review; open a draft PR without merging.
 
 ## Architecture checkpoint
@@ -30,4 +30,5 @@ The migration now follows the requested React layout with `public/`, `src/compon
 - Required branch: `react-migration`.
 - Known baseline risks: contact form wrapper/`FormData` mismatch, unnamed textarea, placeholder mobile social URLs, unused local assets, and CSS selector mismatch around `.works-section`/`.work`.
 - Visual checkpoint: desktop, tablet, and mobile top captures are byte-identical after the JSX conversion. Full-page captures retain the original dimensions; deeper pixel differences begin in animated/remote-image regions and are treated as timing-sensitive baseline variance, not redesign targets.
+- Production checkpoint: `vite build` and the production preview pass with no React page errors. The restricted test environment reports third-party DNS failures for the original remote fonts, Font Awesome kit, Unsplash images, and Simple Icons URLs; these original external dependencies remain a deployment/network risk.
 
