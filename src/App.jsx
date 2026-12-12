@@ -1,5 +1,5 @@
 import { usePortfolioInteractions } from './hooks/usePortfolioInteractions';
-import '../style.css';
+import './style.css';
 import MainLayout from './layouts/MainLayout';
 import About from './pages/About';
 import Services from './pages/Services';
