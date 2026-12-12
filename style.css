@@ -119,7 +119,7 @@ h4 {
 }
 
 /* Ensures the icons smoothly return to normal size when your mouse leaves */
-.nav .box i,
+.nav .box .icon-glyph,
 .nav .box img {
     transition: transform 0.3s ease;
 }
@@ -130,7 +130,7 @@ h4 {
 
 /* Fix to keep icon links black instead of default browser blue */
 .box a,
-.box a i {
+.box a .icon-glyph {
     color: #000000;
     text-decoration: none;
     /* This also removes any unwanted underlines */
@@ -1117,7 +1117,7 @@ h4 {
     /* Zooms slightly on hover */
 }
 
-.play-btn i {
+.play-btn .icon-glyph {
     color: #FF5722;
     /* The orange play icon */
     font-size: 16px;
@@ -1159,7 +1159,7 @@ h4 {
     gap: 3px;
 }
 
-.stars-pill i {
+.stars-pill .icon-glyph {
     color: #111;
     /* Black stars */
     font-size: 10px;
@@ -1525,7 +1525,7 @@ h4 {
     }
 
     /* Resizes the icon to perfectly fit the new 40px circle */
-    .floating-btn a i {
+    .floating-btn a .icon-glyph {
         color: #ffffff !important;
         font-size: 16px !important;
         transition: color 0.3s ease;
@@ -1562,7 +1562,7 @@ h4 {
         /* Turns button white */
     }
 
-    .floating-btn-light a i {
+    .floating-btn-light a .icon-glyph {
         color: #000000 !important;
         /* Turns the hamburger icon black */
     }
@@ -1716,14 +1716,14 @@ h4 {
     color: #ccc;
 }
 
-.mobile-bottom-nav a:hover i {
+.mobile-bottom-nav a:hover .icon-glyph {
     color: #c4ff00;
     /* Neon highlight */
 }
 
 /* --- ACTIVE STATE FOR MOBILE NAV --- */
 /* --- ACTIVE STATE FOR MOBILE NAV --- */
-.mobile-bottom-nav a.active-link i {
+.mobile-bottom-nav a.active-link .icon-glyph {
     color: #c4ff00 !important;
 
     /* Safari Support */

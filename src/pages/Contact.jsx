@@ -11,8 +11,8 @@ export default function Contact() {
             <div className="profile-details">
               <h4>INJAMAMUL HUQ</h4><p>Digital Marketing Expert</p>
               <div className="profile-socials">
-                <a href="YOUR_FACEBOOK_LINK" className="mobile-only-social" target="_blank" rel="noreferrer"><i className="fa-brands fa-facebook-f"></i></a>
-                <a href="YOUR_LINKEDIN_LINK" className="mobile-only-social" target="_blank" rel="noreferrer"><i className="fa-brands fa-linkedin"></i></a>
+                <a href="YOUR_FACEBOOK_LINK" className="mobile-only-social" target="_blank" rel="noreferrer"><FaFacebookF className="icon-glyph" aria-hidden="true" /></a>
+                <a href="YOUR_LINKEDIN_LINK" className="mobile-only-social" target="_blank" rel="noreferrer"><FaLinkedinIn className="icon-glyph" aria-hidden="true" /></a>
                 <a href="https://www.fiverr.com/dropship__guru" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/fiverr/000000" style={{ width: '18px', height: '18px' }} alt="Fiverr" /></a>
                 <a href="https://www.upwork.com/freelancers/dminjamamulhoq" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/upwork/000000" style={{ width: '18px', height: '18px' }} alt="Upwork" /></a>
               </div>
@@ -31,3 +31,5 @@ export default function Contact() {
     </div>
   );
 }
+import { FaFacebookF, FaLinkedinIn } from 'react-icons/fa6';
+

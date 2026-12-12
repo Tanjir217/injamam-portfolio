@@ -1,3 +1,5 @@
+import { FaArrowUpRightFromSquare, FaSquareArrowUpRight } from 'react-icons/fa6';
+
 const projects = [
   ['ECOMMERCE SCALING CAMPAIGN', ['PAID SOCIAL', 'SCALING'], 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=2400&auto=format&fit=crop', 'Ecommerce Scaling'],
   ['HIGH-CONVERTING SALES FUNNEL', ['CRO', 'FUNNELS'], 'https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?q=80&w=2674&auto=format&fit=crop', 'Sales Funnel'],
@@ -18,7 +20,7 @@ export default function Works() {
                   <h3>{title}</h3>
                   <div className="card-tags">{tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
                 </div>
-                <div className="card-icon"><i className="fa-solid fa-arrow-up-right"></i></div>
+                <div className="card-icon"><FaSquareArrowUpRight className="icon-glyph" aria-hidden="true" /></div>
               </div>
               <div className="card-image-box"><img src={image} alt={alt} /></div>
             </div>
@@ -27,7 +29,7 @@ export default function Works() {
             <div className="exp porjects-box">
               <div className="exp-text projects-circle">
                 <a href="https://www.fiverr.com/dropship__guru" target="_blank" rel="noreferrer" style={{ textDecoration: 'none', color: 'inherit' }}>
-                  <p>discover <br /> my projects <i className="fa-solid fa-arrow-up-right-from-square"></i></p>
+                  <p>discover <br /> my projects <FaArrowUpRightFromSquare className="icon-glyph" aria-hidden="true" /></p>
                 </a>
               </div>
               <div className="exp-orange-dot"></div>
@@ -38,3 +40,4 @@ export default function Works() {
     </div>
   );
 }
+

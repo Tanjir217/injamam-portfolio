@@ -13,12 +13,12 @@ export default function Testimonials() {
             <div className="client-rev-card" key={name}>
               <div className="client-image-wrapper">
                 <img src={image} alt={alt} />
-                <div className="play-btn"><i className="fa-solid fa-play"></i></div>
+                <div className="play-btn"><FaPlay className="icon-glyph" aria-hidden="true" /></div>
               </div>
               <div className="client-text-content">
                 <div className="review-top-row">
                   <span className="quote-mark">“</span>
-                  <div className="stars-pill">{[1, 2, 3, 4, 5].map((star) => <i className="fa-solid fa-star" key={star}></i>)}</div>
+                  <div className="stars-pill">{[1, 2, 3, 4, 5].map((star) => <FaStar className="icon-glyph" aria-hidden="true" key={star} />)}</div>
                 </div>
                 <p className="review-text">{review}</p>
                 <div className="client-info"><h4>{name}</h4><p>{role}</p></div>
@@ -30,3 +30,5 @@ export default function Testimonials() {
     </div>
   );
 }
+import { FaPlay, FaStar } from 'react-icons/fa6';
+

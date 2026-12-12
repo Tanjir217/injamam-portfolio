@@ -1,3 +1,5 @@
+import { FaPlus } from 'react-icons/fa6';
+
 export default function Home() {
   return (
     <div className="home">
@@ -18,11 +20,11 @@ export default function Home() {
               </p>
               <div className="home-left-box-content-list">
                 <ul>
-                  <li><i className="fa-solid fa-plus"></i><span>Digital Marketing</span></li>
-                  <li><i className="fa-solid fa-plus"></i><span>CRO Services</span></li>
-                  <li><i className="fa-solid fa-plus"></i><span>PPC Marketing</span></li>
-                  <li><i className="fa-solid fa-plus"></i><span>Content Marketing</span></li>
-                  <li><i className="fa-solid fa-plus"></i><span>Social Media Marketing</span></li>
+                  <li><FaPlus className="icon-glyph" aria-hidden="true" /><span>Digital Marketing</span></li>
+                  <li><FaPlus className="icon-glyph" aria-hidden="true" /><span>CRO Services</span></li>
+                  <li><FaPlus className="icon-glyph" aria-hidden="true" /><span>PPC Marketing</span></li>
+                  <li><FaPlus className="icon-glyph" aria-hidden="true" /><span>Content Marketing</span></li>
+                  <li><FaPlus className="icon-glyph" aria-hidden="true" /><span>Social Media Marketing</span></li>
                 </ul>
               </div>
             </div>
