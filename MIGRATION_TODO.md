@@ -17,7 +17,7 @@ Complete one step at a time. After each step: test it, commit it, push it to `re
 - [x] 9. Add responsive and interaction regression tests.
 - [x] 10. Compare screenshots at all required viewports and fix only parity regressions.
 - [x] 11. Run production build, console/network checks, and measured performance checks.
-- [ ] 12. Complete migration report and final review; open a draft PR without merging.
+- [x] 12. Complete migration report and final review; open a draft PR without merging.
 
 ## Architecture checkpoint
 
