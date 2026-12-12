@@ -655,29 +655,6 @@ h4 {
     overflow-x: hidden;
 }
 
-/* Injects the Right Arrow for Desktop */
-/* Swaps to a Down Arrow for Mobile */
-/* Injects the FontAwesome Right Arrow for Desktop */
-.step-number::after {
-    content: "\f061";
-    /* FontAwesome Right Arrow code */
-    font-family: "FontAwesome", "Font Awesome 6 Free", "Font Awesome 5 Free";
-    font-weight: 900;
-    /* Required for FontAwesome solid icons */
-
-    display: inline-block;
-    font-size: 18px;
-    margin-left: 12px;
-
-    /* Safari Support */
-    -webkit-transform: scaleX(2.5);
-    -webkit-transform-origin: left;
-
-    /* Standard */
-    transform: scaleX(2.5);
-    transform-origin: left;
-}
-
 /* --- The Main Container --- */
 .service-pill-card {
     background-color: #070707;
@@ -692,6 +669,7 @@ h4 {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 40px;
 
     /* Padding: More space on the left, less on the right so the image fits snug */
     padding: 15px 15px 15px 50px;
@@ -707,14 +685,6 @@ h4 {
     align-items: center;
     gap: 30px;
     /* Space between the "01 ->" and the Title */
-}
-
-.step-number {
-    color: #fff;
-    font-size: 14px;
-    font-weight: bold;
-    white-space: nowrap;
-    /* Stops the arrow from wrapping to the next line */
 }
 
 .service-details h2 {
@@ -808,11 +778,6 @@ h4 {
 /* 1. Add smooth transitions to the base elements (Professional Touch) */
 /* This tells the browser to change the color over 0.3 seconds on any change. */
 
-.service-pill-card .step-number {
-    transition: color 0.3s ease;
-    /* Smoothly animates the color property */
-}
-
 .service-pill-card h2 {
     transition: color 0.3s ease;
     /* Smoothly animates the color property */
@@ -820,11 +785,6 @@ h4 {
 
 /* 2. THE TRIGGER: Change the color on hover */
 /* When the main .service-pill-card container is hovered... */
-
-.service-pill-card:hover .step-number {
-    color: #FF5722;
-    /* ...change the number and arrow text to Orange */
-}
 
 .service-pill-card:hover h2 {
     color: #FF5722;
@@ -2003,28 +1963,6 @@ h4 {
         /* Removes leftover desktop padding */
         align-items: center;
         /* Forces the column to the direct center */
-    }
-
-    /* Swaps to a Down Arrow for Mobile */
-    /* Swaps to FontAwesome Down Arrow for Mobile */
-    .step-number::after {
-        content: "\f063";
-        /* FontAwesome Down Arrow code */
-        font-family: "FontAwesome", "Font Awesome 6 Free", "Font Awesome 5 Free";
-        font-weight: 900;
-
-        display: inline-block;
-        font-size: 12px;
-
-        /* Reset horizontal stretch, stretch vertical instead */
-        -webkit-transform: scaleX(1) scaleY(1.2);
-        -webkit-transform-origin: center;
-
-        transform: scaleX(1) scaleY(1.2);
-        transform-origin: center;
-
-        margin-left: 8px;
-        top: 0;
     }
 
     .text-banner {

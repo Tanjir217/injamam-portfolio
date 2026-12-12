@@ -21,7 +21,6 @@ export default function Services() {
           <div className={`serv-box ${index === 1 ? 'serv-box2' : index === 0 ? 'serv-box-1' : ''}`} key={title}>
             <div className="service-pill-card">
               <div className="service-info">
-                <div className="step-number">{index + 1}</div>
                 <div className="service-details">
                   <h2>{title}</h2>
                   <div className="tags-row">{tags.map((tag) => <span className="tag" key={tag}>{tag}</span>)}</div>
