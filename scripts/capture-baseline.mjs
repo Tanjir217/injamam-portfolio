@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import { mkdir } from 'node:fs/promises';
 
 const baseUrl = process.env.BASELINE_URL ?? 'http://127.0.0.1:8000/index.html';
-const outputDir = 'baseline';
+const outputDir = process.env.BASELINE_OUTPUT ?? 'baseline';
 const viewports = [
   { name: 'desktop', width: 1440, height: 900 },
   { name: 'tablet', width: 1024, height: 768 },
