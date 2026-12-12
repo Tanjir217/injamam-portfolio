@@ -14,7 +14,7 @@ Complete one step at a time. After each step: test it, commit it, push it to `re
 - [x] 6. Port home and about sections.
 - [x] 7. Port services and works sections, including animations and external links.
 - [x] 8. Port testimonials, contact section, form contract, and footer.
-- [ ] 9. Add responsive and interaction regression tests.
+- [x] 9. Add responsive and interaction regression tests.
 - [ ] 10. Compare screenshots at all required viewports and fix only parity regressions.
 - [ ] 11. Run production build, console/network checks, and measured performance checks.
 - [ ] 12. Complete migration report and final review; open a draft PR without merging.

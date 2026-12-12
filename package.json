@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "baseline": "node scripts/capture-baseline.mjs",
-    "test:interactions": "node scripts/test-interactions.mjs"
+    "test:interactions": "node scripts/test-interactions.mjs",
+    "test:responsive": "node scripts/test-responsive.mjs"
   },
   "dependencies": {
     "react": "19.3.1",
