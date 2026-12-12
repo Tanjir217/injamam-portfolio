@@ -1,10 +1,23 @@
-import legacyDocument from './legacy-markup.html?raw';
-import '../style.css';
 import { usePortfolioInteractions } from './usePortfolioInteractions';
-
-const bodyMarkup = legacyDocument.match(/<body[^>]*>([\s\S]*?)<\/body>/i)?.[1] ?? '';
+import '../style.css';
+import MainLayout from './layouts/MainLayout';
+import About from './pages/About';
+import Services from './pages/Services';
+import Works from './pages/Works';
+import Testimonials from './pages/Testimonials';
+import Contact from './pages/Contact';
+import Footer from './components/Footer';
 
 export default function App() {
   usePortfolioInteractions();
-  return <div dangerouslySetInnerHTML={{ __html: bodyMarkup }} />;
+  return (
+    <MainLayout>
+      <About />
+      <Services />
+      <Works />
+      <Testimonials />
+      <Contact />
+      <Footer />
+    </MainLayout>
+  );
 }

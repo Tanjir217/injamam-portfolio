@@ -19,6 +19,10 @@ Complete one step at a time. After each step: test it, commit it, push it to `re
 - [ ] 11. Run production build, console/network checks, and measured performance checks.
 - [ ] 12. Complete migration report and final review; open a draft PR without merging.
 
+## Architecture checkpoint
+
+The migration now follows the requested React layout with `public/`, `src/components/`, `src/layouts/`, `src/pages/`, `src/hooks/`, and `src/utils/`. The page files currently use a temporary legacy-markup adapter so the original DOM/CSS remains visually exact while each section is converted to JSX incrementally.
+
 ## Current baseline facts
 
 - Source of truth: the existing one-page HTML/CSS/JS implementation.
